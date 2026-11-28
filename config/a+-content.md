@@ -24,17 +24,36 @@ Modul 1: Standard-Bildheader mit Text (970x600 Pixel)
 Modul-Titel Option 1 (Empfehlung): Was vom Menschen bleibt
 Modul-Titel Option 2: Der Mensch ist nicht ein Muster, sondern viele
 Modul-Titel Option 3: Das Recht auf das eigene Muster
+Modul-Titel Option 4: Kopie oder Mensch?
+Modul-Titel Option 5: Die Partitur klingt nicht
 
 Titel: Die Souveränität des Musters
 
-Text: Was bleibt vom Menschen, wenn alles übertragbar wird? Dieses Buch zeigt: Der Mensch ist nicht ein Muster, sondern viele. Was sich kopieren lässt, ist nicht der Kern. Daraus erwächst ein neues Grundrecht, die Musterautonomie. Eigenständiges Gegenstück zu Band 5 der Serie Das unsterbliche Muster.
+Text Option 1 (Empfehlung, die andere Frage): Das Erbgut ist gelesen, Gehirne werden kartiert, Maschinen bilden Stimme, Stil und Erinnerung nach. Alle fragen, ob der Mensch auf diesem Weg unsterblich wird. Dieses Buch fragt, was dabei übertragen wird und was zurückbleibt. Die Antwort führt zu einem neuen Grundrecht: der Musterautonomie. Eigenständiges Gegenstück zu Band 5 der Serie Das unsterbliche Muster.
+
+Text Option 2 (die These, wie Kurzbeschreibung): Was bleibt vom Menschen, wenn alles übertragbar wird? Dieses Buch zeigt: Der Mensch ist nicht ein Muster, sondern viele. Was sich kopieren lässt, ist nicht der Kern. Daraus erwächst ein neues Grundrecht, die Musterautonomie. Eigenständiges Gegenstück zu Band 5 der Serie Das unsterbliche Muster.
+
+Text Option 3 (das Recht): Wem gehören die Muster eines Menschen, wenn ein Konzern sie aus seinen Spuren zusammensetzt? Zwischen Genetik, Hirnforschung und Philosophie vermisst dieses Buch die Schichten der Identität und begründet die Musterautonomie: das Recht, über das eigene Innerste souverän zu bestimmen. Eigenständiges Gegenstück zu Band 5 der Serie Das unsterbliche Muster.
+
+Text Option 4 (kurz): Wenn Gedächtnis, Stimme und Denkstil nachgebildet werden, ist das noch der Mensch oder nur sein verwertbarer Schatten? Eine nüchterne Vermessung der Schichten unserer Identität und die Begründung eines neuen Grundrechts: der Musterautonomie. Eigenständiges Gegenstück zu Band 5 der Serie Das unsterbliche Muster.
 
 Bild: assets/a+content/kopfbild.png
 
-Bild-Prompt: conceptual visualization of a human head in profile revealed as several translucent layered strata slightly separated like sheets of glass, each layer carrying a different delicate pattern of light, a fainter incomplete copy of the profile drifting beside it and dissolving into mist, deep blue and gold color palette, philosophical aesthetic, minimalist digital art style, high contrast, no text --ar 97:60 --v 6.1 --style raw --q 2
+Bild-Prompt Option 1 (Empfehlung, die Schichten): wide cinematic composition, a human head in profile on the left third revealed as seven translucent layered strata slightly separated like sheets of glass, each layer carrying a different delicate pattern of golden light, the layers fanning out horizontally toward the right across the frame, the last and deepest layer only a soft unfocused glow, dark deep blue background, deep blue and gold color palette, philosophical aesthetic, minimalist digital art style, high contrast, no text --ar 97:60 --v 6.1 --style raw --q 2
+Alt-Text Option 1: Menschliches Profil fächert sich nach rechts in sieben durchscheinende Schichten aus goldenem Licht auf, die tiefste bleibt unscharf.
+Alt-Text Option 1 (max.100): Profil fächert sich in sieben durchscheinende Lichtschichten auf, die tiefste bleibt unscharf.
 
-Alt-Text: Menschliches Profil aus durchscheinenden Lichtschichten in Blau und Gold, daneben löst sich eine unvollständige Kopie in Nebel auf.
-Alt-Text(max.100): Profil aus durchscheinenden Lichtschichten, daneben löst sich eine blasse Kopie in Nebel auf.
+Bild-Prompt Option 2 (Original und Kopie): wide cinematic composition, two human silhouettes facing each other across the frame, the left one dense and warm, filled with layered golden light and fine organic patterns, the right one a precise but hollow wireframe copy made of thin cold blue lines, a stream of glowing particles crossing between them and thinning out before it arrives, dark deep blue background, deep blue and gold color palette, philosophical aesthetic, minimalist digital art style, high contrast, no text --ar 97:60 --v 6.1 --style raw --q 2
+Alt-Text Option 2: Zwei Silhouetten stehen sich gegenüber, links eine warm leuchtende Gestalt, rechts ihre hohle Kopie aus kalten blauen Linien.
+Alt-Text Option 2 (max.100): Warm leuchtende Gestalt steht ihrer hohlen Kopie aus kalten blauen Linien gegenüber.
+
+Bild-Prompt Option 3 (Partitur und Symphonie): wide cinematic composition, a horizontal DNA double helix on the left rendered as a precise engraved musical score, transforming toward the right into flowing golden sound waves and ribbons of living light, the rigid structure dissolving into luminous movement, dark deep blue background, deep blue and gold color palette, philosophical aesthetic, minimalist digital art style, high contrast, no text --ar 97:60 --v 6.1 --style raw --q 2
+Alt-Text Option 3: Eine DNA-Doppelhelix als gestochene Partitur links geht nach rechts in goldene Klangwellen und Lichtbänder über.
+Alt-Text Option 3 (max.100): DNA-Doppelhelix als Partitur geht nach rechts in goldene Klangwellen und Lichtbänder über.
+
+Bild-Prompt Option 4 (die Souveränität): wide cinematic composition, a single human figure seen from behind standing calm in the center, holding a small luminous woven pattern of golden threads close to the chest, faint cold blue mechanical hands reaching in from both edges of the frame and stopping short of the figure, dark deep blue background, deep blue and gold color palette, philosophical aesthetic, minimalist digital art style, high contrast, no text --ar 97:60 --v 6.1 --style raw --q 2
+Alt-Text Option 4: Eine Gestalt hält ein goldenes Fadengeflecht an der Brust, kalte mechanische Hände greifen von den Rändern und erreichen sie nicht.
+Alt-Text Option 4 (max.100): Gestalt hält goldenes Fadengeflecht an der Brust, mechanische Hände erreichen sie nicht.
 
 
 Modul 2: Standard-Drei-Image-Text (300x300 Pixel pro Bild)
