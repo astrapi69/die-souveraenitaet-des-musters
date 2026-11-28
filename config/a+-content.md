@@ -82,3 +82,18 @@ Bild 3: assets/a+content/bild-3.png
 Bild 3 Prompt: conceptual illustration of an open human hand holding a small luminous woven pattern of golden threads, one strand gently loosened by the hand itself while the rest stays woven, distant shadowy structures kept at the edge of the frame, deep blue background with warm gold light, philosophical minimalist digital art, calm sovereign atmosphere, no text --ar 1:1 --v 6.1 --style raw --q 2
 Bild 3 Alt-Text: Offene Hand hält ein leuchtendes Geflecht aus goldenen Fäden und löst selbst einen einzelnen Faden, tiefes Blau.
 Bild 3 Alt-Text(max.100): Offene Hand hält ein leuchtendes Geflecht aus goldenen Fäden und löst einen einzelnen Faden.
+
+Live-Stand (amazon.de, 2026-11-28)
+
+Modul 1 Modul-Titel: Was vom Menschen bleibt (Option 1)
+Modul 1 Titel: Der Mensch ist nicht ein Muster, sondern viele (Modul-Titel Option 2)
+Modul 1 Text: Text Option 1
+Modul 1 Bild: assets/a+content/kopfbild.png
+Modul 2 Modul-Titel: Von der Partitur zum Grundrecht (Option 3)
+Modul 2 Bilder: assets/a+content/bild-1.png, bild-2.png, bild-3.png, Titel und Texte wie oben
+
+Alt-Texte passend zu den erzeugten Bildern (max.100):
+Kopfbild Alt-Text (94 Zeichen): Kopfprofil aus feinem blauem Liniengeflecht, goldenes und blaues Licht strömt nach hinten aus.
+Bild 1 Alt-Text (93 Zeichen): Goldene DNA-Doppelhelix aus Notenlinien vor tiefem Blau, einzelne Noten lösen sich ins Licht.
+Bild 2 Alt-Text (92 Zeichen): Goldene menschliche Gestalt in konzentrischen Kreisen aus feinen Fäden vor tiefblauem Grund.
+Bild 3 Alt-Text (92 Zeichen): Offene Hand trägt ein leuchtendes Geflecht aus goldenen Fäden, das sich nach oben entfaltet.
